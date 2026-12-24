@@ -12,5 +12,6 @@ h2 { font-size: 20px; margin: 32px 0 8px; }
 p, ul { margin: 0 0 12px; }
 ul { padding-left: 20px; }
 a { color: var(--accent); }
+.button { display: inline-block; margin-top: 12px; padding: 12px 22px; border-radius: 12px; background: #c2410c; color: #fff; font-weight: 600; text-decoration: none; }
 .muted { color: var(--muted); }
 footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 15px; }
